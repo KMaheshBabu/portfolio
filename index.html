@@ -3,8 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahesh Babu Kudikala — Senior .NET Lead &amp; Full-Stack Developer</title>
-  <meta name="description" content="Senior .NET Lead & Full-Stack Developer with 11.5+ years of experience in .NET Core, C#, Microservices, SQL Server, Azure, ReactJS, and Angular. Based in Hyderabad, India." />
+  <title>Mahesh Babu Kudikala — Senior .NET Lead &amp; Full-Stack Systems Architect</title>
+  <meta name="description" content="Senior .NET Lead & Full-Stack Systems Architect with 11.5+ years of experience in .NET Core, C#, Microservices, SQL Server, Azure, ReactJS, Angular, and ML.NET. Based in Hyderabad, India." />
+  <meta name="keywords" content="Mahesh Babu Kudikala, Senior .NET Lead, .NET Core Architect, C# Developer, Full-Stack Developer Hyderabad, Microservices, ReactJS, Angular, SQL Server, Azure, ML.NET, RAG AI" />
+  <meta name="author" content="Mahesh Babu Kudikala" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kmaheshbabu.github.io/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mahesh Babu Kudikala Portfolio" />
+  <meta property="og:title" content="Mahesh Babu Kudikala — Senior .NET Lead & Full-Stack Systems Architect" />
+  <meta property="og:description" content="11.5+ years architecting scalable enterprise platforms in .NET Core, C#, Microservices, SQL Server, Azure, ReactJS, and Angular." />
+  <meta property="og:url" content="https://kmaheshbabu.github.io/" />
+  <meta property="og:image" content="https://kmaheshbabu.github.io/profile.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mahesh Babu Kudikala — Senior .NET Lead & Full-Stack Systems Architect" />
+  <meta name="twitter:description" content="11.5+ years architecting scalable enterprise platforms in .NET Core, C#, Microservices, SQL Server, Azure, ReactJS, and Angular." />
+  <meta name="twitter:image" content="https://kmaheshbabu.github.io/profile.jpg" />
+
+  <!-- Schema.org Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mahesh Babu Kudikala",
+    "jobTitle": "Senior .NET Lead & Full-Stack Systems Architect",
+    "url": "https://kmaheshbabu.github.io/",
+    "image": "https://kmaheshbabu.github.io/profile.jpg",
+    "email": "mailto:kudikalamahesh.mstech@gmail.com",
+    "telephone": "+91-9502732170",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/KMaheshBabu",
+      "https://www.linkedin.com/in/maheshbabuk"
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Kakatiya Institute of Technology and Science, Warangal"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Jayamukhi Institute of Technological Sciences"
+      }
+    ],
+    "knowsAbout": [
+      ".NET Core", "C#", "ASP.NET Web API", "Microservices Architecture",
+      "SQL Server", "Microsoft Azure", "React.js", "Angular",
+      "Docker", "Kubernetes", "CI/CD", "ML.NET", "Retrieval-Augmented Generation (RAG)"
+    ]
+  }
+  </script>
 
   <!-- Google Fonts: Space Grotesk, Inter, and JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -326,43 +383,95 @@
       100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
     }
 
-    /* Terminal Window Styling */
-    .terminal-box {
-      background: rgba(8, 12, 22, 0.92);
-      border: 1px solid rgba(34, 211, 238, 0.22);
-      border-radius: 1rem;
-      overflow: hidden;
-      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.8);
-    }
-
-    .terminal-header {
+    /* Profile Avatar Showcase */
+    .profile-avatar-wrapper {
+      position: relative;
+      width: 146px;
+      height: 146px;
+      margin: 0 auto 1.65rem;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      padding: 0.75rem 1rem;
-      background: rgba(15, 23, 42, 0.9);
-      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      justify-content: center;
     }
 
-    .terminal-dots {
-      display: flex;
-      gap: 0.45rem;
-    }
-
-    .terminal-dots span {
-      width: 11px;
-      height: 11px;
+    .profile-avatar-ring {
+      position: absolute;
+      inset: 0;
       border-radius: 50%;
+      padding: 3px;
+      background: conic-gradient(from 0deg, var(--cyan), var(--violet), var(--emerald), var(--cyan));
+      animation: spinAvatarRing 9s linear infinite;
+      box-shadow: 0 0 32px rgba(34, 211, 238, 0.35), 0 0 55px rgba(139, 92, 246, 0.22);
+    }
+
+    @keyframes spinAvatarRing {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .profile-avatar-inner {
+      position: relative;
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: radial-gradient(circle at 30% 25%, #1e293b, #080c16 80%);
+      border: 3px solid var(--bg-obsidian);
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-avatar-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .profile-avatar-wrapper:hover .profile-avatar-inner img {
+      transform: scale(1.06);
+    }
+
+    .profile-monogram-fallback {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.35rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #22d3ee, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      user-select: none;
+    }
+
+    .profile-status-badge {
+      position: absolute;
+      bottom: 6px;
+      right: 8px;
+      z-index: 3;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg-obsidian);
+      border: 2px solid rgba(148, 163, 184, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     /* Hero Layout Grid */
     .hero-section {
-      padding: 4.5rem 0 4rem;
+      padding: 4.25rem 0 4rem;
+      text-align: center;
     }
 
     @media (min-width: 960px) {
       .hero-section {
-        padding: 6rem 0 5rem;
+        padding: 5.5rem 0 5rem;
       }
       .hero-grid {
         max-width: 860px;
@@ -392,6 +501,7 @@
       grid-template-columns: 1fr;
       gap: 1rem;
       margin-top: 3.5rem;
+      text-align: left;
     }
 
     @media (min-width: 640px) {
@@ -872,8 +982,28 @@
       <!-- 1. HERO SECTION -->
       <section class="hero-section">
         <div class="hero-grid">
-          <!-- Centered Hero Identity & Summary -->
+          <!-- Centered Hero Identity, Profile Picture & Summary -->
           <div class="reveal">
+
+            
+            <div class="profile-avatar-wrapper">
+              <div class="profile-avatar-ring" aria-hidden="true"></div>
+              <div class="profile-avatar-inner">
+                <img
+                  src="profile.jpg"
+                  alt="Mahesh Babu Kudikala — Senior .NET Lead & Full-Stack Systems Architect"
+                  width="138"
+                  height="138"
+                  loading="eager"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <span class="profile-monogram-fallback" style="display: none;">MK</span>
+              </div>
+              <span class="profile-status-badge" title="Available for Lead & Architect Roles">
+                <span class="pulse-dot" style="width: 10px; height: 10px;"></span>
+              </span>
+            </div>
+
             <div style="display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.38rem 0.85rem; border-radius: 999px; background: rgba(34, 211, 238, 0.08); border: 1px solid rgba(34, 211, 238, 0.25); margin-bottom: 1.35rem;">
               <svg width="14" height="14" fill="none" stroke="#22d3ee" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -1192,7 +1322,7 @@
 
         <!-- Category Filter Tabs -->
         <div class="filter-bar reveal" role="tablist" aria-label="Filter Technical Skills">
-          <button type="button" class="filter-btn active" data-filter="all">All Capabilities (27)</button>
+          <button type="button" class="filter-btn active" data-filter="all">All Capabilities (25)</button>
           <button type="button" class="filter-btn" data-filter="backend">Backend &amp; .NET</button>
           <button type="button" class="filter-btn" data-filter="frontend">Frontend &amp; SPA</button>
           <button type="button" class="filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
@@ -1557,13 +1687,6 @@
     <span>Copied <strong>kudikalamahesh.mstech@gmail.com</strong> to clipboard!</span>
   </div>
 
-  <style>
-    @keyframes blinkCursor {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-  </style>
-
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       // 1. Dynamic Footer Year
@@ -1687,7 +1810,6 @@
           function updateCounter(now) {
             const elapsed = now - startTime;
             const progress = Math.min(elapsed / duration, 1);
-            // Ease-out cubic
             const eased = 1 - Math.pow(1 - progress, 3);
             const currentVal = (target * eased).toFixed(decimals);
             el.textContent = `${currentVal}${suffix}`;
@@ -1724,27 +1846,6 @@
         });
       });
 
-      // 7. Terminal Typewriter Rotation
-      const terminalPrompts = [
-        'Architecting resilient .NET Core & Microservices...',
-        'Optimizing high-throughput SQL Server workloads...',
-        'Scaling React.js & Angular enterprise SPAs...',
-        'Ready for Lead / Systems Architect leadership.'
-      ];
-      const typewriterEl = document.getElementById('terminal-typewriter');
-      if (typewriterEl) {
-        let promptIdx = 0;
-        setInterval(() => {
-          promptIdx = (promptIdx + 1) % terminalPrompts.length;
-          typewriterEl.style.opacity = '0';
-          setTimeout(() => {
-            typewriterEl.textContent = terminalPrompts[promptIdx];
-            typewriterEl.style.opacity = '1';
-          }, 250);
-        }, 3800);
-        typewriterEl.style.transition = 'opacity 0.25s ease';
-      }
-
       // 7. One-Click Copy Email with Toast Notification
       const emailAddress = 'kudikalamahesh.mstech@gmail.com';
       const toast = document.getElementById('toast-notification');
@@ -1775,7 +1876,7 @@
         });
       });
 
-      // 9. Mobile Drawer & Active Scroll Spy
+      // 8. Mobile Drawer & Active Scroll Spy
       const mobileToggle = document.getElementById('mobile-toggle');
       const mobileDrawer = document.getElementById('mobile-drawer');
       if (mobileToggle && mobileDrawer) {
